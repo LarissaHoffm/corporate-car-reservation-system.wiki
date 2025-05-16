@@ -1,5 +1,3 @@
-# Visão Geral do Projeto
-
 Sistema de gerenciamento de reservas de carros corporativos, com foco em escalabilidade, segurança e performance. 
 
 O sistema contempla três perfis:
