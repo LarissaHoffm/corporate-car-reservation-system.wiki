@@ -2,9 +2,10 @@ Sistema de gerenciamento de reservas de carros corporativos, com foco em escalab
 
 O sistema contempla três perfis:
 
-Administradores
-Aprovadores
-Usuários
+* Administradores
+* Aprovadores
+* Usuários
+
 Cada tipo de usuário possui permissões específicas conforme as regras do negócio definidas nos requisitos funcionais.
 
 Objetivo principal: reduzir conflitos e garantir rastreabilidade no uso de veículos.
