@@ -26,7 +26,7 @@ No contexto da engenharia de software, este projeto representa uma aplicação p
 ### 1.3. Objetivos
 
 **Objetivo Geral:**  
-Desenvolver um sistema web completo de gerenciamento de reservas de veículos corporativos, com controle de acesso baseado em perfis e suporte à auditoria de uso.
+Desenvolver um sistema web de gerenciamento de reservas de veículos corporativos, com controle de acesso baseado em perfis e suporte à auditoria de uso.
 
 **Objetivos Específicos:**
 
@@ -46,7 +46,7 @@ Desenvolver um sistema web completo de gerenciamento de reservas de veículos co
 
 ### 2.1. Tema do Projeto
 
-O projeto propõe o desenvolvimento de uma plataforma web para gerenciamento de reservas de veículos corporativos, com funcionalidades específicas por tipo de usuário: Administrador, Aprovador e Usuário. A aplicação permitirá o controle completo de solicitações de uso de carros, cadastro de veículos e postos credenciados, emissão de relatórios e preenchimento de checklists de devolução.
+O projeto propõe o desenvolvimento de uma plataforma web para gerenciamento de reservas de veículos corporativos.
 
 ### 2.2. Problemas a Resolver
 
@@ -57,11 +57,11 @@ O projeto propõe o desenvolvimento de uma plataforma web para gerenciamento de 
 
 ### 2.3. Limitações
 
-- Integração com órgãos de trânsito para consulta ou emissão de multas em tempo real.
-- Módulo de manutenção preventiva ou corretiva dos veículos.
-- Suporte a aplicativos móveis nativos (iOS/Android) — a solução será responsiva via navegador.
-- Controle financeiro completo com integração a sistemas de reembolso ou folha de pagamento.
-- Auditoria jurídica de uso indevido de veículos ou incidentes legais.
+- Não suportará integração com órgãos de trânsito para consulta ou emissão de multas em tempo real.
+- Não havera módulo de manutenção preventiva ou corretiva dos veículos.
+- Não suportará aplicativos móveis nativos (iOS/Android) — a solução será responsiva via navegador.
+- Não havera controle financeiro completo com integração a sistemas de reembolso ou folha de pagamento.
+- Não havera módulo para auditoria jurídica de uso indevido de veículos ou incidentes legais.
 
 ---
 
