@@ -1,5 +1,3 @@
-# 🧱 Arquitetura do Sistema
-
 * Frontend: React.js.
 * Backend: NestJS.
 * Banco de Dados: PostgreSQL.
