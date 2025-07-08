@@ -4,7 +4,7 @@ desenvolvimento de uma aplicação web responsiva para centralizar e automatizar
 documentos e usuários.
 
 ## Justificativa
-Projeto prático em Engenharia de Software, aplicável em empresas que necessitam de controle digital e seguro de veículos.
+No contexto da engenharia de software, este projeto representa uma aplicação prática de diversos conceitos fundamentais da área. Além disso, a solução possui aplicabilidade real, podendo ser adaptada a qualquer organização que requeira o  controle do uso de veículos de forma digital, segura e escalável. Dessa forma, o projeto possui relevância acadêmica e aplicabilidade prática.
 
 ## Objetivo Geral
 Desenvolver um sistema web de gerenciamento de reservas de veículos corporativos, com controle de acesso baseado em perfis e suporte à auditoria de
