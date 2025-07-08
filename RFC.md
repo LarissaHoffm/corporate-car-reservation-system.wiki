@@ -121,7 +121,7 @@ O projeto propõe o desenvolvimento de uma plataforma web para gerenciamento de 
 
 O diagrama a seguir representa uma das funcionalidades centrais do sistema: o processo de reserva de veículo. Nele, os papéis de **Usuário** e **Aprovador** são destacados, com seus respectivos casos de uso.
 
-![Diagrama de Caso de Uso](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/CasoDeUsoPrincipal.png)
+![Caso de Uso](https://raw.githubusercontent.com/larissahoffmann/corporate-car-reservation-system/main/docs/diagrams/CasoDeUsoPrincipal.png)
 
 ---
 
