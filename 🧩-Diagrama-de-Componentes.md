@@ -1,4 +1,4 @@
-# 🧩 Diagrama de Componentes - Nível 3
+# 🧩 Nível 3
 
 Componentes internos do backend com responsabilidade clara por domínio.
 
