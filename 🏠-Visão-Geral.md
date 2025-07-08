@@ -1,5 +1,3 @@
-# 🏠 Visão Geral
-
 Sistema Web para gerenciamento de reservas de veículos corporativos. Permite solicitações, aprovações, controle de quilometragem, upload de documentos e geração de relatórios, com controle de acesso baseado em perfil.
 
 ## 🎯 Objetivo Geral
