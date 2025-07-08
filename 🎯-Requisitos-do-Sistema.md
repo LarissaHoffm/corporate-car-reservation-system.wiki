@@ -34,7 +34,7 @@
 * RNF11: O sistema deve seguir o padrão arquitetural MVC.
 * RNF12: O sistema deve garantir alta disponibilidade.
 
-### 3.1.1 Funcionalidades Futuras
+### 🚀 Funcionalidades Futuras
 * RF20 (Futuro): Sugestão de rota com API do Google Maps.
 * RF21 (Futuro): Vincular multas a usuários com base na reserva ativa.
 * RF22 (Futuro): Integração com Active Directory (AD).
