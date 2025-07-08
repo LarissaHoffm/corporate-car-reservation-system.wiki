@@ -1,4 +1,4 @@
-# 📦 Diagrama de Contêineres - Nível 2
+# 📦 Nível 2
 
 Mostra como o sistema é dividido entre frontend, backend, banco, cache e autenticação.
 
