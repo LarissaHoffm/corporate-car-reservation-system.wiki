@@ -1,4 +1,4 @@
-### Requisitos Funcionais (RF):
+###✅ Requisitos Funcionais (RF):
 
 * RF01: O sistema deve permitir ao administrador criar, atualizar e remover usuários.
 * RF02: O sistema deve permitir ao administrador atribuir e revogar permissões de aprovador.
@@ -20,7 +20,7 @@
 * RF18: O sistema deve permitir que usuários visualizem seu histórico pessoal de uso de veículos.
 * RF19: O sistema deve permitir ao usuário visualizar os postos cadastrados no caminho entre origem e destino da reserva.
 
-### Requisitos Não-Funcionais (RNF):
+###⚙️ Requisitos Não-Funcionais (RNF):
 * RNF01: O sistema deve ser acessível via navegador web responsivo.
 * RNF02: A autenticação dos usuários deve ser realizada de forma segura, utilizando JWT e OAuth2.
 * RNF03: O backend deve ser implementado utilizando o framework NestJS.
