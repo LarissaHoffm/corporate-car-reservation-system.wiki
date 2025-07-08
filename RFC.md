@@ -121,7 +121,7 @@ O projeto propõe o desenvolvimento de uma plataforma web para gerenciamento de 
 
 O diagrama a seguir representa uma das funcionalidades centrais do sistema: o processo de reserva de veículo. Nele, os papéis de **Usuário** e **Aprovador** são destacados, com seus respectivos casos de uso.
 
-![Caso de Uso](https://raw.githubusercontent.com/larissahoffmann/corporate-car-reservation-system/main/docs/diagrams/CasoDeUsoPrincipal.png)
+![Diagrama de Caso de Uso](https://raw.githubusercontent.com/LarissaHoffm/corporate-car-reservation-system/07fd0b25215aa68e45421457583c5a21b31dd7ce/docs/diagrams/CasoDeUsoPrincipal.png)
 
 ---
 
@@ -134,8 +134,7 @@ Os protótipos de interface do usuário serão desenvolvidos no **Figma**, permi
 
 ### 3.2.1 Diagramas de Atividades
 
-![Diagrama de Atividades](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/DiagramaDeAtividades.png)
-
+![Diagrama de Atividades](https://raw.githubusercontent.com/LarissaHoffm/corporate-car-reservation-system/07fd0b25215aa68e45421457583c5a21b31dd7ce/docs/diagrams/DiagramaDeAtividades.png)
 ---
 
 ### 3.2.2 Visão Inicial da Arquitetura
@@ -168,15 +167,14 @@ Esta seção apresenta a arquitetura da aplicação nos três níveis de abstra�
 
 Este diagrama fornece uma visão geral do sistema no seu ecossistema. Ele mostra como o sistema se relaciona com os principais usuários (atores) e define o propósito da aplicação.
 
-![C4 - Contexto](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/C4SystemContext.png)
-
+![C4 - Contexto](https://raw.githubusercontent.com/LarissaHoffm/corporate-car-reservation-system/07fd0b25215aa68e45421457583c5a21b31dd7ce/docs/diagrams/C4SystemContext.png)
 ---
 
 ### 3.2.4.2 Diagrama de Contêineres - Nível 2
 
 Neste nível, o sistema é decomposto em seus principais contêineres. O diagrama mostra como esses contêineres se comunicam e quais tecnologias são utilizadas, como React.js, NestJS, PostgreSQL, Redis e OAuth2.
 
-![C4 - Contêiner](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/C4Container.png)
+![C4 - Contêineres](https://raw.githubusercontent.com/LarissaHoffm/corporate-car-reservation-system/07fd0b25215aa68e45421457583c5a21b31dd7ce/docs/diagrams/C4Container.png)
 
 ---
 
@@ -184,7 +182,7 @@ Neste nível, o sistema é decomposto em seus principais contêineres. O diagram
 
 Por fim, os componentes internos (módulos ou serviços) são detalhados. Cada componente representa uma responsabilidade clara no sistema, e o diagrama evidencia as interações entre eles dentro do escopo da API do backend.
 
-![C4 - Componentes](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/C4Component.png)
+![C4 - Componentes](https://raw.githubusercontent.com/LarissaHoffm/corporate-car-reservation-system/07fd0b25215aa68e45421457583c5a21b31dd7ce/docs/diagrams/C4Component.png)
 
 ---
 
@@ -243,8 +241,7 @@ Por fim, os componentes internos (módulos ou serviços) são detalhados. Cada c
 
 Abaixo, apresenta-se o diagrama de classes do sistema, representando entidades, atributos e seus relacionamentos no domínio do sistema.
 
-![Diagrama de Classes](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/DiagramaDeClasses.png)
-
+![Diagrama de Classes](https://raw.githubusercontent.com/LarissaHoffm/corporate-car-reservation-system/07fd0b25215aa68e45421457583c5a21b31dd7ce/docs/diagrams/DiagramaDeClasses.png)
 ---
 
 ## 4. Próximos Passos
