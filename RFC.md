@@ -1,15 +1,17 @@
+# SISTEMA PARA RESERVA DE CARROS CORPORATIVOS
 
-# Sistema de Reserva de Carros Corporativos
+CENTRO UNIVERSITÁRIO CATÓLICA DE SANTA CATARINA  
+ENGENHARIA DE SOFTWARE  
 
-**Nome da Estudante:** Larissa Hoffmann de Souza  
-**Curso:** Engenharia de Software  
-**Data de Entrega:** 24/03/2025  
+LARISSA HOFFMANN DE SOUZA  
+
+JOINVILLE, 2025  
 
 ---
 
 ## Resumo
 
-O sistema tem como objetivo otimizar o controle de uso de veículos da frota corporativa. Baseado em uma arquitetura de micro serviços, com React.js no frontend e NestJS no backend, PostgreSQL como banco de dados e infraestrutura em nuvem (Azure), o projeto aborda desde os requisitos funcionais e não funcionais até os aspectos de segurança, usabilidade e monitoramento, propondo uma solução escalável, segura e de alto desempenho.
+Neste projeto é apresentado a especificação de um sistema voltado para o controle de uso de veículos da frota corporativa. Baseado em uma arquitetura de micro serviços, com React.js no frontend e NestJS no backend, PostgreSQL como banco de dados e infraestrutura em nuvem (Azure), o projeto aborda desde os requisitos funcionais e não funcionais até os aspectos de segurança, usabilidade e monitoramento, propondo uma solução escalável e segura.
 
 ---
 
@@ -21,23 +23,24 @@ Empresas que mantêm uma frota de veículos corporativos enfrentam desafios rela
 
 ### 1.2. Justificativa
 
-No contexto da engenharia de software, este projeto representa uma aplicação prática de diversos conceitos fundamentais da área. Além disso, a solução possui aplicabilidade real, podendo ser adaptada a qualquer organização que precise controlar o uso de veículos de forma digital, segura e escalável. Dessa forma, o projeto possui relevância acadêmica e aplicabilidade prática.
+No contexto da engenharia de software, este projeto representa uma aplicação prática de diversos conceitos fundamentais da área. Além disso, a solução possui aplicabilidade real, podendo ser adaptada a qualquer organização que requeira o controle do uso de veículos de forma digital, segura e escalável. Dessa forma, o projeto possui relevância acadêmica e aplicabilidade prática.
 
 ### 1.3. Objetivos
 
-**Objetivo Geral:**  
+#### 1.3.1 Objetivo Geral
+
 Desenvolver um sistema web de gerenciamento de reservas de veículos corporativos, com controle de acesso baseado em perfis e suporte à auditoria de uso.
 
-**Objetivos Específicos:**
+#### 1.3.2 Objetivos Específicos
 
-- Definir e implementar requisitos funcionais e não funcionais.
-- Aplicar arquitetura de micro serviços com C4 Model.
-- Desenvolver interfaces responsivas com React.js, priorizando usabilidade.
-- Implementar backend com NestJS e banco de dados PostgreSQL.
-- Integrar cache com Redis e autenticação com JWT + OAuth2.
-- Automatizar CI/CD com GitHub Actions.
-- Monitorar a aplicação com Prometheus e Grafana.
-- Garantir segurança com criptografia, controle de sessão e logs de auditoria.
+- Definir e implementar requisitos funcionais e não funcionais.  
+- Aplicar arquitetura de micro serviços com C4 Model.  
+- Desenvolver interfaces responsivas com React.js, priorizando usabilidade.  
+- Implementar backend com NestJS e banco de dados PostgreSQL.  
+- Integrar cache com Redis e autenticação com JWT + OAuth2.  
+- Automatizar CI/CD com GitHub Actions.  
+- Monitorar a aplicação com Prometheus e Grafana.  
+- Garantir segurança com criptografia, controle de sessão e logs de auditoria.  
 - Disponibilizar o sistema em ambiente em nuvem escalável (Azure).
 
 ---
@@ -50,18 +53,18 @@ O projeto propõe o desenvolvimento de uma plataforma web para gerenciamento de 
 
 ### 2.2. Problemas a Resolver
 
-- Ausência de automatização na gestão e controle de reservas veiculares.
-- Inexistência de histórico e rastreabilidade de reservas e documentos.
-- Dificuldade de padronizar o processo de solicitação e aprovação de uso de carros.
+- Ausência de automatização na gestão e controle de reservas veiculares.  
+- Inexistência de histórico e rastreabilidade de reservas e documentos.  
+- Dificuldade de padronizar o processo de solicitação e aprovação de uso de carros.  
 - Falta de relatórios consolidados sobre o uso de veículos.
 
 ### 2.3. Limitações
 
-- Não suportará integração com órgãos de trânsito para consulta ou emissão de multas em tempo real.
-- Não havera módulo de manutenção preventiva ou corretiva dos veículos.
-- Não suportará aplicativos móveis nativos (iOS/Android) — a solução será responsiva via navegador.
-- Não havera controle financeiro completo com integração a sistemas de reembolso ou folha de pagamento.
-- Não havera módulo para auditoria jurídica de uso indevido de veículos ou incidentes legais.
+- Não suportará integração com órgãos de trânsito para consulta ou emissão de multas em tempo real.  
+- Não haverá módulo de manutenção preventiva ou corretiva dos veículos.  
+- Não suportará aplicativos móveis nativos (iOS/Android) — a solução será responsiva via navegador.  
+- Não haverá controle financeiro completo com integração a sistemas de reembolso ou folha de pagamento.  
+- Não haverá módulo para auditoria jurídica de uso indevido de veículos ou incidentes legais.
 
 ---
 
@@ -114,152 +117,179 @@ O projeto propõe o desenvolvimento de uma plataforma web para gerenciamento de 
 - **RF23 (Futuro)**: Integração com Microsoft Teams e Outlook.
 ---
 
-### 3.2. Considerações de Design
+## 3.1.2 Diagrama de Caso de Uso
 
-O design do sistema foi orientado por princípios de modularidade, escalabilidade, manutenibilidade e segurança. Os protótipos de interface do usuário serão desenvolvidos no **Figma**, permitindo validação da experiência antes da implementação com React.js.
+O diagrama a seguir representa uma das funcionalidades centrais do sistema: o processo de reserva de veículo. Nele, os papéis de **Usuário** e **Aprovador** são destacados, com seus respectivos casos de uso.
 
-**Visão Inicial da Arquitetura:**
-
-- Frontend: React.js  
-- Backend: NestJS  
-- Banco de Dados: PostgreSQL  
-- Cache: Redis  
-- Integrações: OAuth2  
-- Infraestrutura: Docker + Azure
-
-**Padrões Adotados:**
-
-- Microserviços  
-- MVC  
-- RESTful API  
-- Autenticação com JWT + OAuth2
-
-**Modelos C4:**
-
-- Diagrama de Contexto 
- 
-![structurizr-SystemContext-001](https://github.com/user-attachments/assets/d7b9e5c8-ed3c-4553-9c2e-08ea14fea74c)
-
-- Diagrama de Contêineres  
-
-![structurizr-Container-001-002](https://github.com/user-attachments/assets/aef542e4-ba0a-4800-9e92-a27e4335a6d9)
-
-- Diagrama de Componentes  
-
-![structurizr-Component-001](https://github.com/user-attachments/assets/e91d9850-8dbb-4dea-9ae9-9accde697945)
+![Diagrama de Caso de Uso](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/CasoDeUsoPrincipal.png)
 
 ---
 
-### 3.3. Stack Tecnológica
+## 3.2. Considerações de Design
 
-#### Linguagens
+O design do sistema foi orientado por princípios de **modularidade**, **escalabilidade**, **manutenibilidade** e **segurança**.  
+Os protótipos de interface do usuário serão desenvolvidos no **Figma**, permitindo validação da experiência antes da implementação com **React.js**.
 
-- TypeScript  
-- SQL (PostgreSQL)
+---
+
+### 3.2.1 Diagramas de Atividades
+
+![Diagrama de Atividades](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/DiagramaDeAtividades.png)
+
+---
+
+### 3.2.2 Visão Inicial da Arquitetura
+
+- **Frontend**: React.js  
+- **Backend**: NestJS  
+- **Banco de Dados**: PostgreSQL  
+- **Cache**: Redis  
+- **Integrações**: OAuth2  
+- **Infraestrutura**: Docker + Azure
+
+---
+
+### 3.2.3 Padrões de Arquitetura
+
+- **Microserviços**: Serviços independentes com responsabilidade única  
+- **MVC (Model-View-Controller)**: Aplicado tanto no frontend (React) quanto backend (NestJS)  
+- **RESTful API**: Comunicação entre frontend e backend  
+- **OAuth2 + JWT**: Autenticação e controle de acesso
+
+---
+
+## 3.2.4 Modelos C4 (Visão da Arquitetura)
+
+Esta seção apresenta a arquitetura da aplicação nos três níveis de abstração do C4 Model: Diagrama de Contexto, Contêineres e Componentes.
+
+---
+
+### 3.2.4.1 Diagrama de Contexto - Nível 1
+
+Este diagrama fornece uma visão geral do sistema no seu ecossistema. Ele mostra como o sistema se relaciona com os principais usuários (atores) e define o propósito da aplicação.
+
+![C4 - Contexto](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/C4SystemContext.png)
+
+---
+
+### 3.2.4.2 Diagrama de Contêineres - Nível 2
+
+Neste nível, o sistema é decomposto em seus principais contêineres. O diagrama mostra como esses contêineres se comunicam e quais tecnologias são utilizadas, como React.js, NestJS, PostgreSQL, Redis e OAuth2.
+
+![C4 - Contêiner](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/C4Container.png)
+
+---
+
+### 3.2.4.3 Diagrama de Componentes - Nível 3
+
+Por fim, os componentes internos (módulos ou serviços) são detalhados. Cada componente representa uma responsabilidade clara no sistema, e o diagrama evidencia as interações entre eles dentro do escopo da API do backend.
+
+![C4 - Componentes](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/C4Component.png)
+
+---
+
+## 3.3 Stack Tecnológica
+
+### Linguagens
+
+- **TypeScript**: Utilizado tanto no frontend quanto no backend pela sua tipagem estática, facilitando a manutenção e reduzindo erros em tempo de execução.
+- **SQL (PostgreSQL)**: Escolhido por ser um banco de dados relacional robusto, com suporte a ACID, além de contar com ampla documentação e comunidade ativa.
+
+### Frameworks e Bibliotecas
 
 #### Frontend
 
-- React.js  
-- Tailwind CSS  
-- Axios  
-- React Router
+- **React.js**: Permite desenvolvimento baseado em componentes reutilizáveis. 
+- **Tailwind CSS**: Framework utilitário que acelera o desenvolvimento visual e garante consistência na estilização.
+- **Axios**: Biblioteca eficiente para requisições HTTP, com fácil integração ao React.  
+- **React Router**: Gerência navegação entre páginas de forma declarativa.
 
 #### Backend
 
-- NestJS  
-- TypeORM ou Prisma  
-- Passport.js + JWT  
-- Class Validator  
-- Swagger
+- **NestJS**:  Framework baseado em TypeScript, ideal para aplicações em micro serviços.  
+- **TypeORM ou Prisma**:  Proporcionam abstração sobre o banco de dados relacional. 
+- **Passport.js + JWT**: Conjunto seguro para autenticação baseada em tokens. 
+- **Class Validator**: Validação automática de dados nas classes DTOs, com integração nativa ao NestJS. 
+- **Swagger**: Ferramenta para documentação automática de APIs.
 
-#### Ferramentas
+### Ferramentas de Desenvolvimento
 
-- Git + GitHub  
-- GitHub Actions  
-- **Figma** (protótipos)  
-- Prometheus + Grafana  
-- Wiki (documentação)  
-- GitHub Projects
+- **Git + GitHub**: Controle de versão distribuído e hospedagem com suporte a pull requests, revisão de código e integração com GitHub Actions.
+- **GitHub Actions (CI/CD)**: Automatização de build, testes e deploy contínuo.  
+- **Figma**: Ferramenta utilizada para criação dos protótipos navegáveis do frontend.  
+- **Prometheus + Grafana**: Ferramentas para coleta e visualização de métricas, permitindo análises proativas de desempenho.  
+- **Wiki**: Organização de documentos técnicos, decisões e guias. 
+- **GitHub Projects**:  Utilizado para planejamento, acompanhamento e priorização de tarefas de forma ágil e integrada ao repositório.
 
-#### Execução
+### Ambiente de Execução
 
-- Docker  
-- Azure
+- **Docker**: Todos os serviços (frontend, backend, banco de dados, cache) são isolados em containers, garantindo consistência e independência de ambiente. 
+- **Azure**: Escolhida por sua escalabilidade, integração nativa com serviços de segurança corporativa e confiabilidade no provisionamento de infraestrutura.
 
 ---
 
-### 3.4. Considerações de Segurança
+## 3.4 Considerações de Segurança
 
-- **Autenticação e Autorização**: JWT + OAuth2 + RBAC  
-- **Proteção contra Ataques**: SQLi, XSS, CSRF, via ORM seguro e headers  
-- **Upload Seguro**: Validação de tipo, extensão e tamanho  
-- **Logs e Auditoria**: Winston + OpenTelemetry  
-- **Sessões**: Expiração automática + controle no Redis  
-- **Deploy em Nuvem**: Azure com segurança reforçada
+- **Autenticação e Autorização**: Utilização de JWT com suporte a OAuth2 para login seguro. O controle de acesso segue o modelo RBAC (Role-Based Access Control), com proteção por guards e policies em cada endpoint.  
+- **Segurança Web**:  O sistema aplica proteção contra SQL Injection, XSS e CSRF por meio de ORMs seguros (TypeORM/Prisma), validações com class-validator e políticas de segurança via headers HTTP (CSP, CORS, HSTS).  
+- **Uploads Seguros**: Arquivos enviados pelos usuários passarão por validação de tipo, tamanho e nome. Itens inválidos serão descartados, e os arquivos válidos serão armazenados de forma segura.  
+- **Logs de Auditoria**:  Todas as ações críticas serão registradas com Winston, estruturadas para integração com OpenTelemetry e visualização em tempo real via Prometheus e Grafana. 
+- **Gerenciamento de Sessão**: Sessões inativas serão expiradas automaticamente. Tokens inválidos serão rejeitados, e as sessões removidas do Redis no logout. 
+- **Deploy Seguro**: A infraestrutura na Azure será configurada com variáveis de ambiente protegidas, redes privadas, HTTPS obrigatório e princípios de menor privilégio.
+
+---
+
+## 3.5 Diagrama de Classes (UML)
+
+Abaixo, apresenta-se o diagrama de classes do sistema, representando entidades, atributos e seus relacionamentos no domínio do sistema.
+
+![Diagrama de Classes](https://github.com/larissahoffmann/corporate-car-reservation-system/raw/main/docs/diagrams/DiagramaDeClasses.png)
 
 ---
 
 ## 4. Próximos Passos
 
-### **Portfólio I**
+### Portfólio I
 
-- Modelagem de interfaces e fluxos no Figma.  
-- Definição do banco de dados no PostgreSQL.  
-- Setup de ambiente com Docker.  
-- Estruturação do repositório e CI/CD.  
-- Implementação inicial do backend (NestJS) e autenticação.  
-- Primeiras telas do frontend (React.js).  
-- Defesa do Portfólio I.  
+- Modelagem de interfaces e fluxos no Figma.
+- Definição do banco de dados no PostgreSQL.
+- Setup de ambiente com Docker.
+- Estruturação do repositório e CI/CD.
+- Implementação inicial do backend (NestJS) e autenticação.
+- Primeiras telas do frontend (React.js).
+- Defesa do Portfólio I.
 - Elaboração do plano de produto.
 
-### **Portfólio II**
+### Portfólio II
 
-- Implementação completa das funcionalidades.  
-- Integração entre frontend e backend.  
-- Upload de documentos e geração de relatórios.  
-- Otimização de performance e sessões com Redis.  
-- Testes automatizados (unit, integração, e2e).  
-- Deploy com monitoramento.  
-- Documentação técnica e manual do usuário.  
+- Implementação completa das funcionalidades.
+- Integração entre frontend e backend.
+- Upload de documentos e geração de relatórios.
+- Otimização de performance e sessões com Redis.
+- Testes automatizados (unit, integração, e2e).
+- Deploy com monitoramento.
+- Documentação técnica e manual do usuário.
 - Apresentação final e defesa.
 
 ---
 
 ## 5. Referências
 
-
-- [ATLASSIAN. Jira Software](https://www.atlassian.com/software/jira)  
-- [C4 MODEL. Structurizr](https://c4model.com/)  
-- [DOCKER. Docker Documentation](https://docs.docker.com/)  
-- [FACEBOOK. React](https://reactjs.org/)  
-- [FIGMA. Figma Design Tool](https://www.figma.com/)  
-- [FOWLER, Martin. MVC – Model View Controller](https://martinfowler.com/eaaDev/uiArchs.html)  
-- FOWLER, Martin. *Patterns of Enterprise Application Architecture*. Addison-Wesley, 2002.  
-- [GITHUB. GitHub Actions Documentation](https://docs.github.com/en/actions)  
-- [GITHUB PROJECTS](https://github.com/features/project-management/)  
-- [GRAFANA. Grafana Labs](https://grafana.com/)  
-- [JWT.IO. JSON Web Tokens](https://jwt.io/introduction)  
-- [MICROSOFT. Azure Documentation](https://learn.microsoft.com/en-us/azure/)  
-- [NESTJS. NestJS Framework](https://nestjs.com/)  
-- [OAUTH. OAuth 2.0 Framework](https://oauth.net/2/)  
-- [OPENTELEMETRY. OpenTelemetry](https://opentelemetry.io/)  
-- [POSTGRESQL. PostgreSQL](https://www.postgresql.org/)  
-- [PROMETHEUS. Prometheus](https://prometheus.io/)  
-- [REDIS. Redis.io](https://redis.io/)  
-- [WINSTON. Logger para Node.js](https://github.com/winstonjs/winston)
-
----
-
-## 6. Apêndices (Opcionais)
-
-Dados adicionais que possam ser relevantes.
-
----
-
-## 7. Avaliações de Professores
-
-- Considerações Professor/a: ____________________________________________  
-- Considerações Professor/a: ____________________________________________  
-- Considerações Professor/a: ____________________________________________
-
-
+- [Jira – Atlassian](https://www.atlassian.com/software/jira)  
+- [C4 Model](https://c4model.com/)  
+- [Docker](https://docs.docker.com/)  
+- [React](https://reactjs.org/)  
+- [Figma](https://www.figma.com/)  
+- [MVC – Martin Fowler](https://martinfowler.com/eaaDev/uiArchs.html)  
+- [GitHub Actions](https://docs.github.com/en/actions)  
+- [GitHub Projects](https://github.com/features/project-management/)  
+- [Grafana](https://grafana.com/)  
+- [JWT](https://jwt.io/introduction)  
+- [Microsoft Azure](https://learn.microsoft.com/en-us/azure/)  
+- [NestJS](https://nestjs.com/)  
+- [OAuth2](https://oauth.net/2/)  
+- [OpenTelemetry](https://opentelemetry.io/)  
+- [PostgreSQL](https://www.postgresql.org/)  
+- [Prometheus](https://prometheus.io/)  
+- [Redis](https://redis.io/)  
+- [Winston Logger](https://github.com/winstonjs/winston)
