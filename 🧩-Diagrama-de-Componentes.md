@@ -1,5 +1,6 @@
-# 📦 Diagrama de Contêineres - Nível 2
+# 🧩 Diagrama de Componentes - Nível 3
 
-Mostra como o sistema é dividido entre frontend, backend, banco, cache e autenticação.
+Componentes internos do backend com responsabilidade clara por domínio.
 
-![C4 - Contêineres](https://raw.githubusercontent.com/LarissaHoffm/corporate-car-reservation-system/main/docs/diagrams/C4Container.png)
+![C4 - Componentes](https://raw.githubusercontent.com/LarissaHoffm/corporate-car-reservation-system/main/docs/diagrams/C4Component.png)
+
